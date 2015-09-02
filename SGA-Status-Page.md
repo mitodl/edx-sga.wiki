@@ -1,4 +1,4 @@
-# Staff Graded Assignment (SGA) XBlock:
+# Staff Graded Assignment (SGA)
 
 SGA is an XBlock that allows students to upload documents for grading by their instructors
 
